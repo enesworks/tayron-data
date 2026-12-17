@@ -3,33 +3,33 @@
     "formatVersion": 1,
     "schemaVersion": 1,
     "patch": "16.24",
-    "generatedAt": "2026-12-16T15:29:06.070Z",
-    "revision": "e28e8a1ecfbc942561b03932c204bba2d963a71c2a25d3eee63c51d26cfe3b86",
-    "kind": "full",
-    "baseRevision": null,
-    "artifactUrl": "https://github.com/enesworks/tayron-data/releases/download/data-e28e8a1ecfbc942561b03932c204bba2d963a71c2a25d3eee63c51d26cfe3b86/draft-data-current.json.gz",
-    "sha256": "a9134138bcca58f67b85d41c63fc426bf7987238701e454708633da6f53e6ec5",
-    "compressedBytes": 925421,
-    "fullArtifactUrl": "https://github.com/enesworks/tayron-data/releases/download/data-e28e8a1ecfbc942561b03932c204bba2d963a71c2a25d3eee63c51d26cfe3b86/draft-data-current.json.gz",
-    "fullSha256": "a9134138bcca58f67b85d41c63fc426bf7987238701e454708633da6f53e6ec5",
-    "fullCompressedBytes": 925421,
+    "generatedAt": "2026-12-17T11:04:36.955Z",
+    "revision": "1d94e5dcacec46bfb6e14714ced7ff4327dfe4e9abb562d477adec87a752ae3f",
+    "kind": "delta",
+    "baseRevision": "e28e8a1ecfbc942561b03932c204bba2d963a71c2a25d3eee63c51d26cfe3b86",
+    "artifactUrl": "https://github.com/enesworks/tayron-data/releases/download/data-1d94e5dcacec46bfb6e14714ced7ff4327dfe4e9abb562d477adec87a752ae3f/draft-data-delta-current.json.gz",
+    "sha256": "bf15399c5de6ba354036b25ed40ab60f72191d17a3e80e089599e2a41317a706",
+    "compressedBytes": 515746,
+    "fullArtifactUrl": "https://github.com/enesworks/tayron-data/releases/download/data-1d94e5dcacec46bfb6e14714ced7ff4327dfe4e9abb562d477adec87a752ae3f/draft-data-current.json.gz",
+    "fullSha256": "0368dd856e99e177389f0d6e30c403ded7b21f0e45006f5c27bda50c41c07f77",
+    "fullCompressedBytes": 948701,
     "itemBuildCoverage": {
       "champions": 173,
       "championCoverage": 173,
       "planned": 865,
-      "readyLaneCells": 545,
-      "ready": 545,
-      "insufficient": 320,
+      "readyLaneCells": 557,
+      "ready": 557,
+      "insufficient": 308,
       "unavailable": 0,
       "invalid": 0
     },
-    "runeRevision": "e417925e3a640cdb04ddd7c97b1c55672a47d6df33887933eb4a66190fba5b7a",
+    "runeRevision": "5209491f71f6c3bbd83741ae7e51e19957eeb6017650c70a043fcc65b239e2d2",
     "runeCoverage": {
       "champions": 173,
       "championCoverage": 173,
       "laneCells": 865,
-      "readyLaneCells": 804
+      "readyLaneCells": 808
     }
   },
-  "signature": "YFF8JqHDQh9gBgVJwP4oic0/ZpyER5wJobDZvZAPg039Ae1UYAPVxvc6lUpSdWUF94IiVl1yM7Nbhymp/bqVAA=="
+  "signature": "uQwAmhkE07wNmvkhnP7bd/S7TrbBmdFm/xsZSbbIZyTkR6iBsQefdiE124b5LEFAl15yEYdYNEsdse3rg00lCg=="
 }
