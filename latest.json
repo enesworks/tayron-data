@@ -3,33 +3,33 @@
     "formatVersion": 1,
     "schemaVersion": 1,
     "patch": "16.24",
-    "generatedAt": "2026-12-21T12:00:03.816Z",
-    "revision": "2ed69003ebc33bf602a05f31f6d2e6d4e1c035f6a3ee2504ccc446759516c87b",
+    "generatedAt": "2026-12-22T11:48:21.506Z",
+    "revision": "afa819ca33e861a282e44ac697774b516bffc12f34f46145a2f6af48c644d826",
     "kind": "full",
     "baseRevision": null,
-    "artifactUrl": "https://github.com/enesworks/tayron-data/releases/download/data-2ed69003ebc33bf602a05f31f6d2e6d4e1c035f6a3ee2504ccc446759516c87b/draft-data-current.json.gz",
-    "sha256": "517b5671a2cad93283f4413de24ad24319cefa779761a51703604603c76cfe63",
-    "compressedBytes": 1072081,
-    "fullArtifactUrl": "https://github.com/enesworks/tayron-data/releases/download/data-2ed69003ebc33bf602a05f31f6d2e6d4e1c035f6a3ee2504ccc446759516c87b/draft-data-current.json.gz",
-    "fullSha256": "517b5671a2cad93283f4413de24ad24319cefa779761a51703604603c76cfe63",
-    "fullCompressedBytes": 1072081,
+    "artifactUrl": "https://github.com/enesworks/tayron-data/releases/download/data-afa819ca33e861a282e44ac697774b516bffc12f34f46145a2f6af48c644d826/draft-data-current.json.gz",
+    "sha256": "474689b49e29cf17b47716914c61b74278394b26d663ac42d84c3cd1c70ef50e",
+    "compressedBytes": 1095917,
+    "fullArtifactUrl": "https://github.com/enesworks/tayron-data/releases/download/data-afa819ca33e861a282e44ac697774b516bffc12f34f46145a2f6af48c644d826/draft-data-current.json.gz",
+    "fullSha256": "474689b49e29cf17b47716914c61b74278394b26d663ac42d84c3cd1c70ef50e",
+    "fullCompressedBytes": 1095917,
     "itemBuildCoverage": {
       "champions": 173,
       "championCoverage": 173,
       "planned": 865,
-      "readyLaneCells": 600,
-      "ready": 600,
-      "insufficient": 265,
+      "readyLaneCells": 603,
+      "ready": 603,
+      "insufficient": 262,
       "unavailable": 0,
       "invalid": 0
     },
-    "runeRevision": "0a0251350834c817a03dfc5053b461341ba4d73d7af7820286083b148b6e3632",
+    "runeRevision": "a2bb4342d63151cecaaf19437d579bb28bc7d44683ee1848fb4d9ccdb3b34262",
     "runeCoverage": {
       "champions": 173,
       "championCoverage": 173,
       "laneCells": 865,
-      "readyLaneCells": 832
+      "readyLaneCells": 837
     }
   },
-  "signature": "KY/ZHTGEWd8hXukvl6kjnmnr9i8z+ln6tFLNbWkmCi97F9h/GZsSlGacrG3G1qOVjvq8E/DLxvlr2mSrhC8+Dw=="
+  "signature": "96kzPftsxjJqSYlISk3I83jBpnnixGZ2GqCjk8R14OVYNmjcjTj9x/FP1Stms5EmEwq7E64S7GuyG6uzIkH9Cg=="
 }
